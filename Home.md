@@ -1,5 +1,6 @@
-Welcome to the CPS wiki!
+ICON Contribution Proposal System - A governance mechanism designed to ensure the security and integrity of Contribution Proposals.
 
-Table of contents:
+### Table of contents:
 
 - [Project activity flow](https://github.com/icon-community/CPS/wiki/Project-activity-flow)
+
