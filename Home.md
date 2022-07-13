@@ -10,5 +10,7 @@ This implementation provides an opportunity for ICONists to pursue new initiativ
 - [Applicant Flow](https://github.com/icon-community/CPS/wiki/Applicant-Flow) - Description of the application process flow for prospective applicants
 - [Voter Flow](https://github.com/icon-community/CPS/wiki/Voter-Flow) - Description of the voting process flow for participating validators
 - [Deliverable guidelines](https://github.com/icon-community/CPS/wiki/Deliverable-guidelines) - Guidelines for deliverables from Contribution Proposal System projects
-- [Project activity flow](https://github.com/icon-community/CPS/wiki/Project-activity-flow) - 
+- [Project activity flow](https://github.com/icon-community/CPS/wiki/Project-activity-flow) -
+- [Applicant Templates](https://github.com/icon-community/CPS/wiki/Applicant-Templates) - Templates for proposals and progress reports
+- Voter Assessment Framework - Framework for assessing prospective projects
 
