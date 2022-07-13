@@ -8,3 +8,8 @@ ICON Foundation provides the “Assessment Framework” as a basic framework to 
 > * Does this proposal have clear ways to grow ICON’s KPIs?
 > * Does the project fairly justify its budget?
 > * Are the deliverables and milestones verifiable and tangible?
+
+* Feasibility
+> * Is the roadmap reasonable?
+> * Do the team members have a relevant background?
+
