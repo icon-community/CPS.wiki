@@ -8,6 +8,6 @@ This implementation provides an opportunity for ICONists to pursue new initiativ
 
 - [Purpose](https://github.com/icon-community/CPS/wiki/Purpose)
 - Application Flow
-- 
+- Deliverable Guidelines
 - [Project activity flow](https://github.com/icon-community/CPS/wiki/Project-activity-flow)
 
