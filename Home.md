@@ -9,6 +9,6 @@ This implementation provides an opportunity for ICONists to pursue new initiativ
 - [Purpose](https://github.com/icon-community/CPS/wiki/Purpose)
 - [Applicant Flow](https://github.com/icon-community/CPS/wiki/Applicant-Flow)
 - Voter Flow
-- Deliverable Guidelines
+- [Deliverable guidelines](https://github.com/icon-community/CPS/wiki/Deliverable-guidelines)
 - [Project activity flow](https://github.com/icon-community/CPS/wiki/Project-activity-flow)
 
