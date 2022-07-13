@@ -7,3 +7,6 @@ Projects will be in one of the following states:
 - Disqualified
 
 _Insert chart here..._
+
+
+[Home](https://github.com/icon-community/CPS/wiki/Home)
