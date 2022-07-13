@@ -6,9 +6,9 @@ This implementation provides an opportunity for ICONists to pursue new initiativ
 
 ### Table of contents:
 
-- [Purpose](https://github.com/icon-community/CPS/wiki/Purpose)
-- [Applicant Flow](https://github.com/icon-community/CPS/wiki/Applicant-Flow)
-- Voter Flow
-- [Deliverable guidelines](https://github.com/icon-community/CPS/wiki/Deliverable-guidelines)
-- [Project activity flow](https://github.com/icon-community/CPS/wiki/Project-activity-flow)
+- [Purpose](https://github.com/icon-community/CPS/wiki/Purpose) - An overview of the purpose for the Contribution Proposal System
+- [Applicant Flow](https://github.com/icon-community/CPS/wiki/Applicant-Flow) - Description of the application process flow for prospective applicants
+- [Voter Flow](https://github.com/icon-community/CPS/wiki/Voter-Flow) - Description of the voting process flow for participating validators
+- [Deliverable guidelines](https://github.com/icon-community/CPS/wiki/Deliverable-guidelines) - Guidelines for deliverables from Contribution Proposal System projects
+- [Project activity flow](https://github.com/icon-community/CPS/wiki/Project-activity-flow) - 
 
