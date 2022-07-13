@@ -2,6 +2,6 @@ ICON Contribution Proposal System - A governance mechanism designed to ensure th
 
 ### Table of contents:
 
-- [Purpose]
+- [Purpose](https://github.com/icon-community/CPS/wiki/Purpose)
 - [Project activity flow](https://github.com/icon-community/CPS/wiki/Project-activity-flow)
 
