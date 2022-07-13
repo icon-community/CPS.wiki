@@ -4,7 +4,7 @@ The Contribution Proposal System combines decentralized, distributed, autonomous
 
 This implementation provides an opportunity for ICONists to pursue new initiatives and accrue governance rights within the network. These implementations are a first step towards the migration of the ICON Network into one of the first fully operational Decentralized Autonomous Organizations (DAO).
 
-### Table of contents:
+### Table of contents
 
 - [Purpose](https://github.com/icon-community/CPS/wiki/Purpose) - An overview of the purpose for the Contribution Proposal System
 - [Applicant Flow](https://github.com/icon-community/CPS/wiki/Applicant-Flow) - Description of the application process flow for prospective applicants
