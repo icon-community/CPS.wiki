@@ -7,7 +7,6 @@ The Application Form for a Contribution Proposal will include the following inpu
 * Project Category
 
 > * Infrastructure
-
 > > * For supporting the underlying code base of the blockchain - Infrastructure supporting tools, bug patches, node maintenance tools, etc.
 
 > * Development
