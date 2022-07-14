@@ -97,6 +97,8 @@ A Contribution Proposal becomes Paused if the Progress Report did not receive en
 
 If registered P-Reps reach consensus to Resume the Contribution Proposal, the Contribution Proposal will receive funding at the end of the Voting Period. If registered P-Reps reach consensus to Disqualify the Contribution Proposal, the Sponsor Bond will be kept by the CPF and the Contribution Proposal will no longer receive funding. If registered P-Reps can not reach consensus, the Contribution Proposal will remain Paused until the next Voting Period.
 
+**(Include Diagram)**
+
 ### Disqualifying Contribution Proposals
 
 Disqualifications can occur if a Progress Report is not submitted prior to the end of an Application Period or if registered P-Reps vote to disqualify a Paused Contribution Proposal. registered P-Reps can disqualify a Contribution Proposal to prevent malicious actors from taking advantage of the network. Disqualification should be used in situations of blatant scams or continued poor performance, while Pausing a Contribution Proposal should be used for projects that have temporarily halted work or projects that have submitted an unsatisfactory Progress Report. If poor performance continues, registered P-Reps can resort to a full Disqualification. 
