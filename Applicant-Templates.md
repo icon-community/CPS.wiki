@@ -1,7 +1,5 @@
 ## Proposal Template
-
 The Application Form for a Contribution Proposal will include the following inputs from the proposer:
-
 * Project Name
 * Project Category
 
