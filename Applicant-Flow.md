@@ -1,3 +1,5 @@
+WIP
+
 ## Application Process
 
 There are two periods associated with the application process, the Application Period and the Voting Period. These periods will be on an approximately 15 day (648,000 blocks) rotation. The Contribution Proposal System will accept applications only during the Application Period, then registered P-Reps will vote on pending Contribution Proposals and re-evaluate Active Contribution Proposals during the Voting Period.
