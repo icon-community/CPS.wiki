@@ -4,7 +4,7 @@ There are two periods associated with the CPS funding process, the Application P
 
 _please see [Applicant Flow](https://github.com/icon-community/CPS/wiki/Applicant-Flow) for a more detailed explanation on the application process_
 
-- Grant proposal applications and progress reports are accepted
+- Grant applications and progress reports are accepted
 - Validators register to participate in CPS governance
 
 ## Voting Period
