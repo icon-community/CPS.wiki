@@ -1,4 +1,4 @@
-There are two periods associated with the application process, the Application Period and the Voting Period. These periods will be on an approximately 15 day (648,000 blocks) rotation.
+There are two periods associated with the CPS funding process, the Application Period and the Voting Period. These periods will be on an approximately 15 day (648,000 blocks) rotation.
 
 ## Application Period
 
