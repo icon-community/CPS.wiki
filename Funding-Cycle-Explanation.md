@@ -13,4 +13,5 @@ _please see [Voter Flow](https://github.com/icon-community/CPS/wiki/Voter-Flow) 
 
 - Registered Validators vote on submitted proposals and progress reports
 
+## Example
 Below is what the funding cycle would look like for a successful, 3-month duration grant proposal through the CPS:
