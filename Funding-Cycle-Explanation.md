@@ -1,9 +1,9 @@
 There are two periods associated with the application process, the Application Period and the Voting Period. These periods will be on an approximately 15 day (648,000 blocks) rotation.
 
 - Application Period
+_ please see [Applicant Flow](https://github.com/icon-community/CPS/wiki/Applicant-Flow)for a more detailed explanation on the application process _
 > - Grant proposal applications and progress reports are accepted
 > - Validators register to participate in CPS governance
-> - 
 
 - Voting Period
 > - Registered Validators vote on submitted proposals and progress reports
