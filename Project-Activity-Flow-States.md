@@ -11,5 +11,5 @@ There are multiple possible project states during the CPS funding cycles, below 
 | Rejected   | Proposal did not reach super-majority acceptance during initial voting phase.        |
 | Voting      | Initial proposal was submitted during the application period and is currently being voted on by Validators during the voting period.       |
 
-![projectactivityflowstates drawio](https://user-images.githubusercontent.com/98855020/180875793-65030bcf-a3e2-46e3-bdc4-72b0d2f6091b.png)
+![projectactivityflowstates drawio (2)](https://user-images.githubusercontent.com/98855020/180875923-dab44a0f-e074-4849-9dbf-24dd8c8b7cd6.png)
 
