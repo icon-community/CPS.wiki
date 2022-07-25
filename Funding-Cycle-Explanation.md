@@ -17,5 +17,6 @@ _please see [Voter Flow](https://github.com/icon-community/CPS/wiki/Voter-Flow) 
 
 ## Example
 Below is what the funding cycle would look like for a successful, 3-month duration grant proposal through the CPS:
+
 ![cps funding cycle example](https://user-images.githubusercontent.com/98855020/180869652-bf3b2201-77c4-4d2b-a843-61d960b7df46.png)
 
