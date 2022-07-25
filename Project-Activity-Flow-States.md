@@ -1,12 +1,1 @@
-This is for the flow of CPS projects
-
-Projects will be in one of the following states:
-- Voting
-- Active
-- Paused
-- Disqualified
-
-_Insert chart here..._
-
-
-[Home](https://github.com/icon-community/CPS/wiki/Home)
+There are multiple possible project states during the CPS funding cycles, below are the most common:
