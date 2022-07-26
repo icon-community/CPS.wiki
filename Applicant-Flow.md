@@ -62,34 +62,28 @@ If a Progress Report is not submitted on time in consecutive periods, the fundin
 
 ### Payment of the approved budget
 
-Once a proposal is approved, funds will be released in the form of monthly installments, with the first installment being paid at the end of the Voting Period in which it was approved. For example, if the approved budget was 6,000 ICX over 6 months, 1,000 ICX will be paid at the end of each Voting Period for 6 months.
+Once a proposal is approved, funds will be released in the form of monthly installments, with the first installment being paid at the end of the Voting Period in which its first progress report was approved. For example, if the approved budget was 6,000 bnUSD over 6 months, 1,000 bnUSD will be paid at the end of each Voting Period for 6 months.
 
 ### Progress Reports
 
-In order to increase transparency, support active community engagement, and increase participation in the ecosystem, approved Contribution Proposals will be required to prepare Progress Reports. These reports will need to be submitted during every Application Period in which it is an Active Contribution Proposal. The submission cycle of Progress Reports matches the cycle of Application Periods.
+In order to increase transparency, support active community engagement, and increase participation in the ecosystem, approved Contribution Proposals will be required to prepare Progress Reports. These reports will need to be submitted during every Application Period in which it is an Active Contribution Proposal. The submission cycle of Progress Reports matches the cycle of Application Periods (see [here](https://github.com/icon-community/CPS/wiki/Funding-Cycle-Explanation) for an explanation on CPS funding cycles).
 
-Registered P-Reps will have the option to Approve or Reject the Progress Report. If a Progress Report does not receive enough Approval Votes, it becomes Paused. If a Progress Report is rejected, the Contribution Proposal will also become Paused.
+Registered Validators will have the option to Approve or Reject the Progress Report. If a Progress Report does not receive enough Approval Votes, it becomes Paused. If a Progress Report is rejected, the Contribution Proposal will also become Paused (see project states [here](https://github.com/icon-community/CPS/wiki/Project-Activity-Flow-States)).
 
-The recommended requirements for each progress report are outlined in the Appendix section of this paper. Progress Reports are designed to ensure approved proposals are contributing in a satisfactory manner relative to ICONists’ expectations. To this point, the proposer must submit a Progress Report every cycle in order to claim funding from the CPF. Progress Reports provide registered P-Reps an opportunity to re-examine whether or not they would like to allow this project to continue to receive funding. Once submitted, an immutable record of each Progress Report will be saved on the ICON public blockchain.
-
-### Budget Adjustments
-
-Proposers will have the ability to request an adjustment to the approved budget of a Contribution Proposal to account for changes in ICX price and/or changes in the scope of the project over time. A request for a budget adjustment will be submitted with their Progress Report during the Application Period.
-
-During the voting period, registered P-Reps will review the budget adjustment request. A budget adjustment will require approval from at least 67% of registered P-Reps and at least 67% of the stake-weighted vote of registered P-Reps. If the budget adjustment request does not reach approval, the Contribution Proposal will continue with the original budget.
+For the recommened structure of a Progress Report, please visit our template [here](https://github.com/icon-project/grants-program/blob/main/templates/yymmdd-project-progress-report.md). Progress Reports are designed to ensure approved proposals are contributing in a satisfactory manner relative to ICONists’ expectations. To this point, the proposer must submit a Progress Report every cycle in order to claim funding from the CPF. Progress Reports provide registered Validators an opportunity to re-examine whether or not they would like to allow this project to continue to receive funding. Once submitted, an immutable record of each Progress Report will be saved on the ICON public blockchain.
 
 ### Paused Contribution Proposals
 
-A Contribution Proposal becomes Paused if the Progress Report did not receive enough Approval Votes. Paused Contribution Proposals will not receive funding at the end of the Voting Period. During the next Voting Period, registered P-Reps will have the option to Resume the Contribution Proposal or Disqualify the Contribution Proposal.
+A Contribution Proposal becomes Paused if the Progress Report did not receive enough Approval Votes. Paused Contribution Proposals will not receive funding at the end of the Voting Period. During the next Voting Period, registered Validators will have the option to resume the Contribution Proposal or disqualify the Contribution Proposal.
 
-If registered P-Reps reach consensus to Resume the Contribution Proposal, the Contribution Proposal will receive funding at the end of the Voting Period. If registered P-Reps reach consensus to Disqualify the Contribution Proposal, the Sponsor Bond will be kept by the CPF and the Contribution Proposal will no longer receive funding. If registered P-Reps can not reach consensus, the Contribution Proposal will remain Paused until the next Voting Period.
+If registered Validators reach consensus to resume the Contribution Proposal, the Contribution Proposal will receive funding at the end of the Voting Period. If registered Validators reach consensus to disqualify the Contribution Proposal, the Sponsor Bond will be kept by the CPF and the Contribution Proposal will no longer receive funding. If registered Validators can not reach consensus, the Contribution Proposal will remain Paused until the next Voting Period.
 
-**(Include Diagram)**
+![image](https://user-images.githubusercontent.com/98855020/181104766-af49565c-d944-4372-926b-63c0b8d96b8d.png)
 
 ### Disqualifying Contribution Proposals
 
-Disqualifications can occur if a Progress Report is not submitted prior to the end of an Application Period or if registered P-Reps vote to disqualify a Paused Contribution Proposal. registered P-Reps can disqualify a Contribution Proposal to prevent malicious actors from taking advantage of the network. Disqualification should be used in situations of blatant scams or continued poor performance, while Pausing a Contribution Proposal should be used for projects that have temporarily halted work or projects that have submitted an unsatisfactory Progress Report. If poor performance continues, registered P-Reps can resort to a full Disqualification. 
+Disqualifications can occur if a Progress Report is not submitted prior to the end of an Application Period or if registered Validators vote to disqualify a paused Contribution Proposal. Registered Validators can disqualify a Contribution Proposal to prevent malicious actors from taking advantage of the network. Disqualification should be used in situations of blatant scams or continued poor performance, while pausing a Contribution Proposal should be used for projects that have temporarily halted work or projects that have submitted an unsatisfactory Progress Report. If poor performance continues, registered P-Reps can resort to a full disqualification. 
 
-This vote will be made available during the Voting Period. In order to Disqualify a Contribution Proposal, 67% of the stake-weighted and non-stake-weighted vote of the registered P-Reps in the current Voting Period must vote to Disqualify. 
+This vote will be made available during the Voting Period. In order to disqualify a Contribution Proposal, 67% of the stake-weighted and non-stake-weighted vote of the registered Validators in the current Voting Period must vote to disqualify. 
 
 
