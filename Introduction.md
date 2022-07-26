@@ -1,4 +1,4 @@
-### Introduction
+### Purpose
 
 One of the most significant innovations by the ICON Project thus far has been the inception of Contribution Proposals. While on the surface level these appear to be ways to simply fund projects, the underlying decentralized, autonomous governance mechanism described in this paper allows for a level of human organization, funding and decision making that is only enabled by blockchain technology.
 
@@ -16,7 +16,7 @@ Funding for contribution proposals comes from ICX held in the Contribution Propo
 
 Payments to approved Contribution Proposals will come from the CPF and will be made in monthly installments. Payments are made in bnUSD, the native stablecoin of the ICON ecosystem. The amount of bnUSD per installment and the number of installments is based on the length and budget of the approved Contribution Proposal. The CPF will set aside the entire budget upon approval of a Contribution Proposal, as the amount of bnUSD funding for the CPF from month to month is unknown. 
 
-Proposals receive funding based on their priority ranking given by Validators during the Voting Period. For more details on how the priority ranking system works, please see [this explanation](https://github.com/icon-community/CPS/wiki/Applicant-Flow).
+Proposals receive funding based on their priority ranking given by Validators during the Voting Period. For more details on how the priority ranking system works, please see [this explanation](https://github.com/icon-community/CPS/wiki/Priority-Voting-Explanation).
 
 ### Registering to Manage the CPS
 
