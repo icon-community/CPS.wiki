@@ -2,9 +2,15 @@ Voters on the Contribution Proposal System are Validators of the ICON Network wh
 
 Validators are tasked with sponsoring prospective applications, voting on submitted applications and keeping approved projects accountable via monthly progress reports.
 
-Project Sponsorship
+### Project Sponsorship
+Each contribution proposal requires a sponsorship from a participating Validator. Sponsor Validators provide 10% of the approved budget as a "Sponsor Bond" to create trust that due diligence has been done by the Sponsor Validator.
 
-Application Period
+Sponsors are rewarded for their due diligence, guidance and risk taken by receiving 2% of the approved budget on a successful proposal. This implies a 20% ROI for a Sponsor's Bond.
+
+* If a project is rejected, the Sponsor Bond is returned to the Validator.
+* If an active project is disqualified, the Sponsor Bond is kept by the CPF Treasury.
+
+### Application Period
 
 Voting Period
 
