@@ -1,3 +1,5 @@
+<img width="1427" alt="Screen Shot 2022-07-26 at 4 29 36 PM" src="https://user-images.githubusercontent.com/98855020/181115507-2e15d96d-454b-4982-a6c8-92b1b4bf2b2e.png">
+
 ICON's Contribution Proposal System (CPS) is a decentralized governance mechanism that is governed by ICON Network Validators, built to support developers and teams wanting to contribute to the ICON blockchain.
 
 The CPS eliminates the necessity of a central authority in grant decision making processes and provides an opportunity for ICONists to pursue new initiatives and accrue governance rights within the network.
