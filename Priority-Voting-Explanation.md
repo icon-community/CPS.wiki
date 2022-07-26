@@ -8,7 +8,7 @@ During the Application Period, four proposals are submitted for a total requeste
 - Proposal #3 - 500 bnUSD
 - Proposal #4 - 200 bnUSD
 
-_any # of proposals for any amount of bnUSD are eligible to be proposed during the application period_
+_*any # of proposals for any amount of bnUSD are eligible to be proposed during the application period_
 
 ### Voting Period
 
