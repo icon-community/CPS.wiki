@@ -1,75 +1,58 @@
-WIP
-
 ## Application Process
 
-There are two periods associated with the application process, the Application Period and the Voting Period. These periods will be on an approximately 15 day (648,000 blocks) rotation. The Contribution Proposal System will accept applications only during the Application Period, then registered P-Reps will vote on pending Contribution Proposals and re-evaluate Active Contribution Proposals during the Voting Period.
+There are two periods associated with the application process, the Application Period and the Voting Period. These periods will be on an approximately 15 day (648,000 blocks) rotation. The Contribution Proposal System will accept applications only during the Application Period, then registered Validators will vote on pending Contribution Proposals and re-evaluate Active Contribution Proposals during the Voting Period.
 
 ### Application Period
 
-The Application Period is when ICONists have the opportunity to submit Contribution Proposals to the Contribution Proposal System and submit Budget Adjustment Requests for Active Contribution Proposals. 
+The Application Period is when ICONists have the opportunity to submit Contribution Proposals to the Contribution Proposal System and Progress Reports for Active Contribution Proposals. 
 
-All Contribution Proposals will go through the following application process: publish & discuss on the ICON forum (recommended), write the Contribution Proposal, enter the requested budget amount, select the Sponsor P-Rep (the Sponsor P-Rep will then approve or reject the sponsorship), pay a 50 ICX fee to be burned, then submit the proposal.
+All Contribution Proposals will go through the following application process: publish & discuss on the ICON forum (recommended), write the Contribution Proposal, enter the requested budget amount, select the Sponsor Validator (the Sponsor Validator will then approve or reject the sponsorship), pay a 50 ICX fee to be burned, then submit the proposal.
 
 The Application Process of a Contribution Proposal is best understood through example. See the below user flow of Bob, an ICONist looking to submit a Contribution Proposal:
 
 1. Bob wants to submit a Contribution Proposal to get funding for his project
 
-2. Bob writes his proposal and publishes it on forum.icon.community
+2. Bob writes his proposal using the [recommended proposal template](https://github.com/icon-project/grants-program/blob/main/templates/yymmdd-project-proposal.md) and publishes it on [the ICON community forum](https://forum.icon.community/)
 
-3. P-Reps and ICONists all discuss the proposal
+3. Validators and ICONists all discuss the proposal
 
-4. A few P-Reps volunteer to “Sponsor” Bob’s proposal
+4. A few Validators volunteer to “Sponsor” Bob’s proposal
 
-5. Bob visits the CPS Dashboard and writes his proposal. Bob requests 100,000 ICX for a 3 month project
+5. Bob visits the [CPS Dashboard](https://cps.icon.community/dashboard) and writes his official proposal. Bob requests 100,000 bnUSD for a 3 month project
 
-6. Bob selects P-Rep ABC to be the Sponsor because this P-Rep has offered their resources to help Bob with the project
+6. Bob selects Validator ABC to be the Sponsor because this Validator has offered their resources to help Bob with the project
 
 7. Bob submits his proposal and pays a 50 ICX fee for the proposal. The 50 ICX is burned
 
-8. P-Rep ABC receives an alert that they have a Sponsorship Request
+8. Validator ABC receives an alert that they have a Sponsorship Request
 
-9. P-Rep ABC knows Bob is not a scammer and approves the Sponsorship
+9. Validator ABC knows Bob is not a scammer and approves the Sponsorship
 
-10. P-Rep ABC sends 10,000 ICX to a smart contract for the Sponsor Bond
+10. Validator ABC sends 10,000 bnUSD to a smart contract for the Sponsor Bond
 
 Upon completion of the above process, Bob’s Contribution Proposal will be pending until the end of the following Voting Period.
 
+_*for additional explanation on the various proposal states, please see the provided glossary [here](https://github.com/icon-community/CPS/wiki/Project-Activity-Flow-States)
+
 ### Voting Period
 
-The Voting Period is when all registered P-reps are responsible for evaluating and voting on pending Contribution Proposals and re-evaluating Active Contribution Proposals.
+The Voting Period is when all registered Validators are responsible for evaluating and voting on pending Contribution Proposals and re-evaluating Progress Reports from Active Contribution Proposals.
 
-In order to pass a Pending Contribution Proposal, at least 67% of registered P-Reps must vote to approve and at least 67% of the stake-weighted vote of registered P-Reps must approve. Registered P-Reps will have the option to approve, reject, or abstain. The only difference between a reject vote and an abstain vote is to allow registered P-Reps to express a more specific opinion. Additionally, registered P-Reps will be required to type a brief explanation of their decision in a text box when submitting their decision to give more visibility into the decision making process.
+In order to pass a Pending Contribution Proposal, at least 67% of registered Validators must vote to approve and at least 67% of the stake-weighted vote of registered Validators must approve. Registered Validators will have the option to approve, reject, or abstain. The only difference between a reject vote and an abstain vote is to allow registered Validators to express a more specific opinion. Additionally, registered Validators will be required to type a brief explanation of their decision in a text box when submitting their decision to give more visibility into the decision making process.
 
 We continue the previous example with Bob’s Contribution Proposal below:
 
-1. Bob’s Contribution Proposal is currently pending and is being evaluated by registered P-Reps
+1. Bob’s Contribution Proposal is currently pending and is being evaluated by registered Validators
 
-2. Registered P-Reps vote on the proposal
+2. Registered Validators vote on the proposal
 
-3. 70% of registered P-Reps and 70% of the stake-weighted vote decide to approve Bob’s Proposal
+3. 70% of registered Validators and 70% of the stake-weighted vote of registered Validators decide to approve Bob’s Proposal
 
-4. P-Rep ABC will receive the Sponsor Reward in monthly installments and Bob will receive the funding for his project in monthly installments
+4. Validator ABC will receive the Sponsor Reward in monthly installments and Bob will receive the funding for his project in monthly installments
 
-5. If Bob’s proposal did not pass, Bob’s proposal is moved to “Rejected” status. The Sponsor Bond would then be returned to P-Rep ABC
+5. If Bob’s proposal did not pass, Bob’s proposal is moved to “Rejected” status. The Sponsor Bond would then be returned to Validator ABC and 50% of Bob's application fee is returned to him (25 ICX)
 
-6. If approved, and later disqualified for being a scam, the 10,000 ICX from P-Rep ABC is kept by the CPF, no more funding goes to Bob’s proposal, and no more Sponsor Rewards are paid to P-Rep ABC
-
-In summary, the actions available to registered P-Reps during the Voting Period are listed below. Some of these items are discussed in more detail later in the paper.
-
-**Pending Contribution Proposals**
-* Approve
-* Reject
-* Abstain
-
-**Active Contribution Proposals**
-* Approve Progress Report
-* Reject Progress Report 
-* Approve Budget Change Request
-* Reject Budget Change Request
-
-**Paused Contribution Proposals**
-* Approve Progress Report (Resume Contribution Proposal)
-* Reject Progress Report (Disqualify Contribution Proposal)
+6. If approved, and later disqualified for being a scam, the 10,000 bnUSD from Validator ABC is kept by the CPF Treasury, no more funding goes to Bob’s proposal, and no more Sponsor Rewards are paid to Validator ABC
 
 ## Execution and Progress Reports
 
