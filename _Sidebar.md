@@ -1,4 +1,4 @@
-- [Table of Contents](https://github.com/icon-community/CPS/wiki)
+- [Home](https://github.com/icon-community/CPS/wiki)
 - [Introduction](https://github.com/icon-community/CPS/wiki/Introduction)
 - [Applicant Flow](https://github.com/icon-community/CPS/wiki/Applicant-Flow)
 - [Application Templates](https://github.com/icon-community/CPS/wiki/Application-Templates)
