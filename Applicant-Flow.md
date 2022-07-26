@@ -32,7 +32,7 @@ The Application Process of a Contribution Proposal is best understood through ex
 
 Upon completion of the above process, Bob’s Contribution Proposal will be pending until the end of the following Voting Period.
 
-_*for additional explanation on the various proposal states, please see the provided glossary [here](https://github.com/icon-community/CPS/wiki/Project-Activity-Flow-States)
+_*for additional explanation on the various proposal states, please see the provided glossary [here](https://github.com/icon-community/CPS/wiki/Project-Activity-Flow-States)_
 
 ### Voting Period
 
@@ -56,7 +56,9 @@ We continue the previous example with Bob’s Contribution Proposal below:
 
 ## Execution and Progress Reports
 
-All approved Contribution Proposals are expected to execute the project in accordance with the original proposal and are expected to start work upon receiving payment of the first installment. In order to prevent malicious actors from taking advantage of the Contribution Proposal System, approved Contribution Proposals must follow up with Progress Reports each Application Period. If a Progress Report is not submitted on time, the funding from the CPF will not be paid, the proposal will be disqualified, and the Sponsor Bond will be kept by the CPF.
+All approved Contribution Proposals are expected to execute the project in accordance with the original proposal and are expected to start work upon receiving payment of the first installment. In order to prevent malicious actors from taking advantage of the Contribution Proposal System, approved Contribution Proposals must follow up with Progress Reports each Application Period. If a Progress Report is not submitted on time, the funding from the CPF will not be paid, the proposal will be paused. 
+
+If a Progress Report is not submitted on time in consecutive periods, the funding from the CPF will not be paid, the proposal will be disqualified making it no longer eligible to receive funding, and the Sponsor Bond will be kept by the CPF.
 
 ### Payment of the approved budget
 
