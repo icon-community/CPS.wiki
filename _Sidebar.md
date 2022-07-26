@@ -7,7 +7,7 @@
 - [Voter Flow](https://github.com/icon-community/CPS/wiki/Voter-Flow)
 - [Voter Assessment Framework](https://github.com/icon-community/CPS/wiki/Voter-Assessment-Framework)
 - [Priority Voting Explanation](https://github.com/icon-community/CPS/wiki/Priority-Voting-Explanation)
-- [Deliverable guidelines](https://github.com/icon-community/CPS/wiki/Deliverable-guidelines)
+- [Deliverable Guidelines](https://github.com/icon-community/CPS/wiki/Deliverable-Guidelines)
 - [Smart Contract Methods](https://github.com/icon-community/CPS/wiki/Smart-Contract-Methods)
 - [Tutorials](https://github.com/icon-community/CPS/wiki/Tutorials)
 
