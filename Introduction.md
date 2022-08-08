@@ -22,7 +22,10 @@ Proposals receive funding based on their priority ranking given by Validators du
 
 The CPS will be managed by Validators that voluntarily register to do so. Any Validator in the top 100 may register to manage the CPF, giving them a voice in how network resources are allocated. Additionally, registered Validators will have the opportunity to be a Sponsor, which is explained in detail in the next section. Validators may unregister if they so choose. 
 
-Registered Validators that fail to submit a vote during a Voting Period will be unregistered from the CPS and must pay a fine by burning ICX in order to register again. The penalty issued is dynamic, based on the size of delegation the Validator holds. The maximum penalty a Validator can receive is...
+Registered Validators that fail to submit a vote during a Voting Period will be unregistered from the CPS and must pay a fine by burning ICX in order to register again. The penalty issued is dynamic, based on the size of delegation the Validator holds. The maximum penalty a Validator can receive is 500 bnUSD for the first penalty, 1000 bnUSD for the second, etc.
+
+The formula used for the dynamic penalty fee is:
+`(delegation_amount * amount) // self.max_delegation.get()`
 
 ### Sponsor Validators
 
