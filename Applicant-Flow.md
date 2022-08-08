@@ -76,7 +76,7 @@ For the recommened structure of a Progress Report, please visit our template [he
 
 A Contribution Proposal becomes Paused if the Progress Report did not receive enough Approval Votes. Paused Contribution Proposals will not receive funding at the end of the Voting Period. During the next Voting Period, registered Validators will have the option to resume the Contribution Proposal or disqualify the Contribution Proposal.
 
-If registered Validators reach consensus to resume the Contribution Proposal, the Contribution Proposal will receive funding at the end of the Voting Period. If registered Validators reach consensus to disqualify the Contribution Proposal, the Sponsor Bond will be kept by the CPF and the Contribution Proposal will no longer receive funding. If registered Validators can not reach consensus, the Contribution Proposal will remain Paused until the next Voting Period.
+If registered Validators reach consensus to resume the Contribution Proposal, the Contribution Proposal will receive funding at the end of the Voting Period. If registered Validators reach consensus to disqualify the Contribution Proposal, the Sponsor Bond will be kept by the CPF and the Contribution Proposal will no longer receive funding. If registered Validators can not reach consensus, the Contribution Proposal will be disqualified.
 
 ![image](https://user-images.githubusercontent.com/98855020/181104766-af49565c-d944-4372-926b-63c0b8d96b8d.png)
 
